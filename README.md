@@ -1,6 +1,6 @@
 # Hi, I'm Xavier Moorkattil 👋
 
-I am a **Full-Stack Software Developer** focused on building scalable web applications, backend systems, and open-source tools across 110+ public repositories.
+I am a **Full-Stack Software Developer** focused on building scalable web applications, backend systems, and open-source tools across 120+ public repositories.
 
 ### Featured Work
 - **[OpenTape](https://github.com/XAVIER-MOORKATTIL/opentape-spec)** (`@opentape/cli` & [Live Registry](https://opentape-registry.onrender.com)): Open NDJSON + Merkle-tree specification, zero-dependency npm CLI, and cloud verification registry for deterministic execution replay.  
